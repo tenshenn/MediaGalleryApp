@@ -1,0 +1,57 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EFEFEF">
+
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scaleType="centerCrop"
+        android:src="@drawable/p5" />
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="16dp"
+        android:weightSum="3">
+
+        <ImageView
+            android:id="@+id/buttonPrev"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:src="@drawable/prev_button"
+            android:background="?attr/selectableItemBackground"
+            android:layout_marginBottom="10dp"/>
+
+        <ImageView
+            android:id="@+id/buttonPlayPause"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:src="@drawable/turn"
+            android:background="?attr/selectableItemBackground"
+            android:layout_marginBottom="10dp"/>
+
+        <ImageView
+            android:id="@+id/buttonNext"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:src="@drawable/next_button"
+            android:background="?attr/selectableItemBackground"
+            android:layout_marginBottom="10dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>
